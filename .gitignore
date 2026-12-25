@@ -1,0 +1,8 @@
+.env
+secret.txt
+vault.json
+tempCodeRunnerFile.py
+*.exe
+__pycache__/
+vortex/
+ultron/
